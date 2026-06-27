@@ -1,0 +1,13 @@
+# Swift Package Manager build output
+.build/
+.swiftpm/
+
+# Assembled app bundle (rebuilt via ./build.sh)
+TokenMeter.app/
+
+# macOS
+.DS_Store
+
+# Xcode (if opened there)
+*.xcodeproj/xcuserdata/
+DerivedData/
